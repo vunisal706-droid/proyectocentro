@@ -1,4 +1,4 @@
-const CACHE = 'plan-centro-v5-b2612232200';
+const CACHE = 'plan-centro-v5-b2612232203';
 const ASSETS = [
   './', './index.html', './manifest.json',
   './data/resumenes.js',
